@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Beranda • Kampus Kita</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <meta name="description" content="Website kampus modern: berita, agenda, fakultas, dan penerimaan mahasiswa baru.">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <div class="left">
+      <a href="index.html" class="active"><img src="assets/images/logo.svg" alt="Kampus Kita"></a>
+      <nav class="menu">
+        <a href="about.html">Tentang</a>
+        <a href="news.html">Berita</a>
+        <a href="events.html">Agenda</a>
+        <a href="faculties.html">Fakultas</a>
+        <a href="admissions.html">Penerimaan</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </div>
+    <div class="right">
+      <a class="cta" href="admissions.html#daftar">Daftar</a>
+    </div>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="container wrap">
+    <div>
+      <span class="kicker">Selamat datang di</span>
+      <h1><span data-site-name>Kampus Kita</span></h1>
+      <p>Universitas dengan karakter <strong>unggul, islami, dan berkemajuan</strong>. Temukan berita terbaru, program studi, dan informasi penerimaan di sini.</p>
+      <div class="cards" id="hero-cards"></div>
+    </div>
+    <div class="card">
+      <h3>Cari Cepat</h3>
+      <div class="search">
+        <input type="search" id="q" placeholder="Cari berita...">
+        <button onclick="location.href='news.html?q='+encodeURIComponent(document.getElementById('q').value)">Cari</button>
+      </div>
+      <hr class="sep">
+      <div class="alert">Butuh bantuan? Hubungi kami via WhatsApp atau email yang tertera di bawah.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Sorotan</h2>
+    <p class="lead">Tiga hal yang paling sering dicari calon mahasiswa dan orang tua.</p>
+    <div class="grid-3" id="highlights"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="container">
+    <div class="grid-2">
+      <div>
+        <h2>Berita Terbaru</h2>
+        <div id="home-news"></div>
+      </div>
+      <div>
+        <h2>Agenda Kampus</h2>
+        <div id="home-events"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <img src="assets/images/logo.svg" alt="" style="height:40px;margin-bottom:8px">
+      <p data-site-address>Alamat Kampus</p>
+      <p>Telp: <span data-site-phone></span><br>Email: <span data-site-email></span></p>
+    </div>
+    <div>
+      <h4>Pranala</h4>
+      <ul id="footer-links-1"></ul>
+    </div>
+    <div>
+      <h4>Akademik</h4>
+      <ul id="footer-links-2"></ul>
+    </div>
+    <div>
+      <h4>Penerimaan</h4>
+      <ul id="footer-links-3"></ul>
+    </div>
+  </div>
+  <div style="border-top:1px solid #1f2937">
+    <div class="container" style="padding:12px 0;font-size:14px;display:flex;justify-content:space-between;">
+      <div>© 2025 <span data-site-name>Kampus Kita</span>. All rights reserved.</div>
+      <div>
+        <a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
